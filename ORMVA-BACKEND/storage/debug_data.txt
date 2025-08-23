@@ -1,0 +1,131 @@
+Array
+(
+    [success] => 1
+    [message] => Statistiques cheptel chargées avec succès
+    [stats] => Array
+        (
+            [0] => Array
+                (
+                    [title] => Total Animaux
+                    [value] => 3,256
+                    [icon] => pawPrint
+                    [color] => from-green-500 to-green-600
+                )
+
+            [1] => Array
+                (
+                    [title] => Espèces différentes
+                    [value] => 6
+                    [icon] => barChart3
+                    [color] => from-blue-500 to-blue-600
+                )
+
+            [2] => Array
+                (
+                    [title] => Races différentes
+                    [value] => 23
+                    [icon] => pieChart
+                    [color] => from-purple-500 to-purple-600
+                )
+
+        )
+
+    [chartData] => Array
+        (
+            [0] => Array
+                (
+                    [name] => Bovin
+                    [value] => 165
+                )
+
+            [1] => Array
+                (
+                    [name] => Camelin
+                    [value] => 65
+                )
+
+            [2] => Array
+                (
+                    [name] => Caprin
+                    [value] => 546
+                )
+
+            [3] => Array
+                (
+                    [name] => Équin
+                    [value] => 115
+                )
+
+            [4] => Array
+                (
+                    [name] => Ovin
+                    [value] => 808
+                )
+
+            [5] => Array
+                (
+                    [name] => Volaille
+                    [value] => 1557
+                )
+
+        )
+
+    [chartType] => pie
+    [tableData] => Array
+        (
+            [headers] => Array
+                (
+                    [0] => Espèce
+                    [1] => Nombre
+                    [2] => Pourcentage
+                )
+
+            [rows] => Array
+                (
+                    [0] => Array
+                        (
+                            [0] => Bovin
+                            [1] => 165
+                            [2] => 5.1%
+                        )
+
+                    [1] => Array
+                        (
+                            [0] => Camelin
+                            [1] => 65
+                            [2] => 2%
+                        )
+
+                    [2] => Array
+                        (
+                            [0] => Caprin
+                            [1] => 546
+                            [2] => 16.8%
+                        )
+
+                    [3] => Array
+                        (
+                            [0] => Équin
+                            [1] => 115
+                            [2] => 3.5%
+                        )
+
+                    [4] => Array
+                        (
+                            [0] => Ovin
+                            [1] => 808
+                            [2] => 24.8%
+                        )
+
+                    [5] => Array
+                        (
+                            [0] => Volaille
+                            [1] => 1,557
+                            [2] => 47.8%
+                        )
+
+                )
+
+        )
+
+)

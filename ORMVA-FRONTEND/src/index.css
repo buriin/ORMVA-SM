@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    @apply bg-gradient-to-br from-green-50 to-emerald-50;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-green-600 hover:bg-green-700 text-white font-medium px-4 py-2 rounded-lg transition-colors duration-200;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent outline-none transition-all duration-200;
+  }
+  
+  .card-nature {
+    @apply bg-white/80 backdrop-blur-sm shadow-lg border border-green-100 rounded-xl;
+  }
+  
+  .shadow-nature {
+    box-shadow: 0 4px 6px -1px rgba(34, 197, 94, 0.1), 0 2px 4px -1px rgba(34, 197, 94, 0.06);
+  }
+}
+
+/* Classes personnalisées pour les couleurs primary et nature */
+.bg-primary-50 { background-color: #f0fdf4; }
+.bg-primary-100 { background-color: #dcfce7; }
+.bg-primary-200 { background-color: #bbf7d0; }
+.bg-primary-300 { background-color: #86efac; }
+.bg-primary-400 { background-color: #4ade80; }
+.bg-primary-500 { background-color: #22c55e; }
+.bg-primary-600 { background-color: #16a34a; }
+.bg-primary-700 { background-color: #15803d; }
+.bg-primary-800 { background-color: #166534; }
+.bg-primary-900 { background-color: #14532d; }
+
+.text-primary-50 { color: #f0fdf4; }
+.text-primary-100 { color: #dcfce7; }
+.text-primary-200 { color: #bbf7d0; }
+.text-primary-300 { color: #86efac; }
+.text-primary-400 { color: #4ade80; }
+.text-primary-500 { color: #22c55e; }
+.text-primary-600 { color: #16a34a; }
+.text-primary-700 { color: #15803d; }
+.text-primary-800 { color: #166534; }
+.text-primary-900 { color: #14532d; }
+
+.border-primary-100 { border-color: #dcfce7; }
+.border-primary-200 { border-color: #bbf7d0; }
+.border-primary-300 { border-color: #86efac; }
+.border-primary-500 { border-color: #22c55e; }
+.border-primary-600 { border-color: #16a34a; }
+
+.focus\:ring-primary-500:focus {
+  --tw-ring-color: #22c55e;
+}
+
+.hover\:bg-primary-700:hover {
+  background-color: #15803d;
+}
+
+.bg-nature-50 { background-color: #f7fee7; }
+.bg-nature-100 { background-color: #ecfccb; }
+.bg-nature-200 { background-color: #d9f99d; }
+.bg-nature-300 { background-color: #bef264; }
+.bg-nature-400 { background-color: #a3e635; }
+.bg-nature-500 { background-color: #84cc16; }
+.bg-nature-600 { background-color: #65a30d; }
+.bg-nature-700 { background-color: #4d7c0f; }
+.bg-nature-800 { background-color: #3f6212; }
+.bg-nature-900 { background-color: #365314; }
+
+.text-nature-500 { color: #84cc16; }
+.text-nature-600 { color: #65a30d; }
+.text-nature-700 { color: #4d7c0f; }
